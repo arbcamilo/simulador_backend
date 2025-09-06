@@ -1,0 +1,41 @@
+# Go
+# Binaries for programs and plugins
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+*.test
+*.out
+
+# Output of the go coverage tool, specifically when used with LiteIDE
+*.cov
+
+# Dependency directories (remove the comment below if you use Go modules)
+/vendor/
+
+# Go workspace file
+go.work
+
+# IDE/editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+
+# Build output
+bin/
+
+# SQLC generated code
+/internal/infrastructure/postgres/db/*.go
+!internal/infrastructure/postgres/db/*.sql.go
+
+# Logs
+*.log
+
+# Docker
+*.pid
+
+# Test cache
+*.testcache

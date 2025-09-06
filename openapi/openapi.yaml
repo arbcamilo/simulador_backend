@@ -1,0 +1,76 @@
+openapi: 3.0.0
+info:
+  title: Simulador de Obra API
+  version: 1.0.0
+paths:
+  /v1/projects:
+    post:
+      summary: Crear un proyecto
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              properties:
+                name:
+                  type: string
+                currency:
+                  type: string
+      responses:
+        '201':
+          description: Proyecto creado
+    get:
+      summary: Listar proyectos
+      responses:
+        '200':
+          description: Lista de proyectos
+  /v1/projects/{id}:
+    get:
+      summary: Obtener proyecto por ID
+      parameters:
+        - in: path
+          name: id
+          required: true
+          schema:
+            type: string
+      responses:
+        '200':
+          description: Proyecto
+  /v1/simulations:
+    post:
+      summary: Crear simulación
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              properties:
+                project_id:
+                  type: string
+                type:
+                  type: string
+                area_m2:
+                  type: number
+                floors:
+                  type: integer
+                finish_grade:
+                  type: string
+                params:
+                  type: object
+      responses:
+        '201':
+          description: Simulación creada
+  /v1/simulations/{id}:
+    get:
+      summary: Obtener simulación por ID
+      parameters:
+        - in: path
+          name: id
+          required: true
+          schema:
+            type: string
+      responses:
+        '200':
+          description: Simulación

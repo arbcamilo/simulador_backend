@@ -1,0 +1,14 @@
+DROP TABLE IF EXISTS reports;
+DROP TABLE IF EXISTS scenario_results;
+DROP TABLE IF EXISTS scenarios;
+DROP TABLE IF EXISTS emission_factors;
+DROP TABLE IF EXISTS cost_items;
+DROP TABLE IF EXISTS cost_estimates;
+DROP TABLE IF EXISTS rules;
+DROP TABLE IF EXISTS service_rates;
+DROP TABLE IF EXISTS services;
+DROP TABLE IF EXISTS material_prices;
+DROP TABLE IF EXISTS materials;
+DROP TABLE IF EXISTS typologies;
+DROP TABLE IF EXISTS simulations;
+DROP TABLE IF EXISTS projects;
